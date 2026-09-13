@@ -1,5 +1,5 @@
 {
-    "学术高频词": [
+    "PTE高频词": [
         {
             "word": "academic",
             "translation": "adj. 学术的",
@@ -1454,6 +1454,141 @@
             "word": "dimension",
             "translation": "n. 维度；方面",
             "tip": "a measurable extent or a particular aspect of something"
+        },
+        {
+            "word": "apartment",
+            "translation": "n. 公寓",
+            "tip": "a self-contained living unit in a building"
+        },
+        {
+            "word": "housing",
+            "translation": "n. 住宿；住房",
+            "tip": "buildings or places where people live"
+        },
+        {
+            "word": "residence",
+            "translation": "n. 住宅",
+            "tip": "a place where someone lives, especially a student residence"
+        },
+        {
+            "word": "flat",
+            "translation": "n. 公寓",
+            "tip": "a set of rooms for living in, especially on one floor"
+        },
+        {
+            "word": "studio",
+            "translation": "n. 公寓；单间公寓",
+            "tip": "a small apartment with one main room"
+        },
+        {
+            "word": "roommate",
+            "translation": "n. 室友",
+            "tip": "a person who shares a room or apartment with another"
+        },
+        {
+            "word": "neighbor",
+            "translation": "n. 邻居",
+            "tip": "a person living next to or near another"
+        },
+        {
+            "word": "cleaning duty",
+            "translation": "n. 清洁责任",
+            "tip": "a responsibility to clean shared living spaces"
+        },
+        {
+            "word": "laundry",
+            "translation": "n. 洗衣",
+            "tip": "clothes and sheets that need washing, or the act of washing them"
+        },
+        {
+            "word": "household",
+            "translation": "n. 家务；家庭",
+            "tip": "the people living together in a house, or domestic tasks"
+        },
+        {
+            "word": "noise",
+            "translation": "n. 噪音",
+            "tip": "unwanted or unpleasant sound"
+        },
+        {
+            "word": "facilities",
+            "translation": "n. 设施",
+            "tip": "places, amenities, or equipment provided for a particular purpose"
+        },
+        {
+            "word": "nearby",
+            "translation": "adj./adv. 附近",
+            "tip": "located close to a place"
+        },
+        {
+            "word": "far away",
+            "translation": "adv. 远离",
+            "tip": "at a great distance"
+        },
+        {
+            "word": "commute",
+            "translation": "v. 通勤",
+            "tip": "to travel regularly between home and work or school"
+        },
+        {
+            "word": "transport",
+            "translation": "n./v. 交通；运输",
+            "tip": "the system or means of moving people or goods"
+        },
+        {
+            "word": "traffic jam",
+            "translation": "n. 交通堵塞",
+            "tip": "a situation in which many vehicles are unable to move"
+        },
+        {
+            "word": "bicycle (bike)",
+            "translation": "n. 自行车",
+            "tip": "a two-wheeled vehicle powered by pedaling"
+        },
+        {
+            "word": "flexible",
+            "translation": "adj. 灵活的",
+            "tip": "able to change or adapt easily"
+        },
+        {
+            "word": "off-campus",
+            "translation": "adj. 校外的",
+            "tip": "located outside the grounds of a school or university"
+        },
+        {
+            "word": "on-campus",
+            "translation": "adj. 校内的",
+            "tip": "located within the grounds of a school or university"
+        },
+        {
+            "word": "share",
+            "translation": "v. 共享；合租",
+            "tip": "to use or have something jointly with others"
+        },
+        {
+            "word": "meal",
+            "translation": "n. 餐食",
+            "tip": "food eaten at a particular time"
+        },
+        {
+            "word": "diet",
+            "translation": "n. 饮食",
+            "tip": "the kinds of food that a person usually eats"
+        },
+        {
+            "word": "cook",
+            "translation": "v. 做饭",
+            "tip": "to prepare food by heating it"
+        },
+        {
+            "word": "junk food",
+            "translation": "n. 垃圾食品",
+            "tip": "food that is high in calories but low in nutritional value"
+        },
+        {
+            "word": "complaint",
+            "translation": "n. 投诉",
+            "tip": "a statement that something is unsatisfactory or unacceptable"
         }
     ],
     "国家和地区": [
@@ -1461,11 +1596,6 @@
             "word": "Asia",
             "translation": "n. 亚洲",
             "tip": "the largest continent, located in the eastern and northern hemispheres"
-        },
-        {
-            "word": "Asian",
-            "translation": "adj./n. 亚洲的/亚洲人",
-            "tip": "relating to Asia or its people"
         },
         {
             "word": "Europe",
@@ -1538,24 +1668,9 @@
             "tip": "a country in North America, a federal republic of 50 states"
         },
         {
-            "word": "USA",
-            "translation": "n. 美国",
-            "tip": "abbreviation for United States of America"
-        },
-        {
-            "word": "US",
-            "translation": "n. 美国",
-            "tip": "abbreviation for United States"
-        },
-        {
             "word": "United Kingdom",
             "translation": "n. 英国",
             "tip": "a country in Europe, consisting of England, Scotland, Wales, and Northern Ireland"
-        },
-        {
-            "word": "UK",
-            "translation": "n. 英国",
-            "tip": "abbreviation for United Kingdom"
         },
         {
             "word": "Britain",
@@ -1578,11 +1693,6 @@
             "tip": "an island country in the southwestern Pacific Ocean"
         },
         {
-            "word": "China",
-            "translation": "n. 中国",
-            "tip": "a country in East Asia, the most populous country in the world"
-        },
-        {
             "word": "India",
             "translation": "n. 印度",
             "tip": "a country in South Asia, the second most populous country"
@@ -1593,9 +1703,9 @@
             "tip": "the capital city of Italy, once the center of the Roman Empire"
         },
         {
-            "word": "Roman Empire",
-            "translation": "n. 罗马帝国",
-            "tip": "the post-Republican period of ancient Rome, a large territorial empire"
+            "word": "Roman Republic",
+            "translation": "n. 罗马共和国",
+            "tip": "the era of classical Roman civilisation beginning with the overthrow of the Roman Kingdom"
         },
         {
             "word": "France",
@@ -1663,24 +1773,9 @@
             "tip": "a sovereign island city-state in Southeast Asia"
         },
         {
-            "word": "Japan",
-            "translation": "n. 日本",
-            "tip": "an island country in East Asia"
-        },
-        {
             "word": "South Korea",
             "translation": "n. 韩国",
             "tip": "a country in East Asia, occupying the southern part of the Korean Peninsula"
-        },
-        {
-            "word": "Saudi Arabia",
-            "translation": "n. 沙特阿拉伯",
-            "tip": "a country in Western Asia, constituting the bulk of the Arabian Peninsula"
-        },
-        {
-            "word": "Israel",
-            "translation": "n. 以色列",
-            "tip": "a country in the Middle East, on the southeastern shore of the Mediterranean Sea"
         },
         {
             "word": "Egypt",
@@ -1691,16 +1786,6 @@
             "word": "South Africa",
             "translation": "n. 南非",
             "tip": "the southernmost country in Africa"
-        },
-        {
-            "word": "Nigeria",
-            "translation": "n. 尼日利亚",
-            "tip": "a country in West Africa"
-        },
-        {
-            "word": "Kenya",
-            "translation": "n. 肯尼亚",
-            "tip": "a country in East Africa"
         },
         {
             "word": "Brazil",
@@ -1731,16 +1816,6 @@
             "word": "Thailand",
             "translation": "n. 泰国",
             "tip": "a country in Southeast Asia"
-        },
-        {
-            "word": "United Arab Emirates",
-            "translation": "n. 阿联酋",
-            "tip": "a country in Western Asia at the eastern end of the Arabian Peninsula"
-        },
-        {
-            "word": "UAE",
-            "translation": "n. 阿联酋",
-            "tip": "abbreviation for United Arab Emirates"
         }
     ]
 }
