@@ -126,12 +126,14 @@ h1 {
     display: flex;
     justify-content: center;
     gap: clamp(3px, 1vw, 8px);
-    flex-wrap: wrap;
+    /* 不换行：长单词宁可让格子窄一点，也不能把一个单词拆到两行 */
+    flex-wrap: nowrap;
 }
 
 .letter-box {
     width: clamp(1.1rem, 5vw, 2.5rem);
     height: clamp(2.4rem, 8vw, 3rem);
+    min-width: 0;
     border-bottom: 3px solid #2c3e50;
     background: transparent;
     color: #2c3e50;
@@ -164,6 +166,25 @@ h1 {
     font-size: 2rem;
     cursor: pointer;
     transition: background 0.2s;
+}
+
+.speech-hint {
+    margin-bottom: 20px;
+    padding: 10px 16px;
+    border: 1px solid #f5d7a1;
+    border-radius: 12px;
+    background: #fef5e7;
+    color: #8a5a11;
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+.speech-hint[hidden] {
+    display: none;
+}
+
+.speak-btn.is-unavailable {
+    opacity: 0.55;
 }
 
 .speak-btn:hover:not(:disabled) {
@@ -233,6 +254,15 @@ h1 {
     box-shadow: none;
     cursor: not-allowed;
     opacity: 0.6;
+}
+
+/* 键盘操作（Enter / Tab）必须看得见焦点 */
+.action-btn:focus-visible,
+.show-answer-btn:focus-visible,
+.speak-btn:focus-visible,
+#theme:focus-visible {
+    outline: 3px solid #2980b9;
+    outline-offset: 2px;
 }
 
 .message {
